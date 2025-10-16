@@ -1,0 +1,118 @@
+/* Background */
+body {
+  background-image: url("wod-banyans-background.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #fafafa;
+}
+
+.nav {
+  --bs-nav-link-color: black;
+}
+
+.nav-link:hover {
+  color: #0d6efd !important; 
+}
+
+/* Dropdown */
+.dropdown-menu {
+  background-color: #fafafa;
+  border: 1px solid #ddd;
+}
+
+.dropdown-item {
+  color: #000;
+  transition: background-color 0.2s ease;
+}
+
+.dropdown-item:hover {
+  background-color: #e9ecef;
+}
+
+/* Hero */
+.hero-section {
+  padding: 120px 0;
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+.hero-section h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.hero-section h3 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-top: 15px;
+}
+
+.hero-section h4 {
+  font-size: 1.1rem;
+  margin-top: 10px;
+  font-weight: 400;
+}
+
+/* Footer */
+footer {
+  background-color: #1c1c1c;
+  color: #fafafa;
+}
+
+footer h3 {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+footer p {
+  margin-bottom: 0.5rem;
+}
+
+/* Subscribe */
+footer input {
+  width: 100%;
+  border-radius: 0;
+  margin-bottom: 0.5rem;
+}
+
+footer button {
+  width: 33%;
+  display: block;
+  margin: 0 auto;
+  border-radius: 0;
+}
+
+/* Icons */
+.nav-link i {
+  font-size: 1.1rem;
+  vertical-align: middle;
+}
+
+/* Collapsed Nav */
+.navbar-collapse.show .navbar-nav {
+  flex-direction: row !important;
+  flex-wrap: wrap;
+  justify-content: center;
+  background-color: #fafafa;
+  padding: 10px;
+}
+
+.navbar-collapse.show .nav-item {
+  margin: 5px 10px;
+}
+
+/* Spacing */
+.navbar .container {
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+
+.navbar-nav .nav-item {
+  margin: 0 0.5rem;
+}

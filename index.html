@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Banyans Kailua</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous">
+
+    <!-- Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body class="d-flex flex-column min-vh-100">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light py-2">
+      <div class="container px-4">
+        <!-- Logo -->
+        <a class="navbar-brand" href="#">
+          <img src="wod-banyans-logo.png" alt="Banyans Kailua Logo" width="220px">
+        </a>
+
+        <!-- Toggle -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav" aria-controls="navbarNav"
+                aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Links -->
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+          <ul class="navbar-nav align-items-center flex-lg-row flex-wrap text-center text-lg-start">
+            <li class="nav-item"><a class="nav-link active fw-bold text-decoration-underline" href="#">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Banyans Menu</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Reservations</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Events</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Gift Cards</a></li>
+
+            <!-- Icons -->
+            <li class="nav-item"><a class="nav-link" href="#"><i class="bi bi-instagram"></i></a></li>
+            <li class="nav-item"><a class="nav-link" href="#"><i class="bi bi-facebook"></i></a></li>
+            <li class="nav-item"><a class="nav-link" href="#"><i class="bi bi-twitter-x"></i></a></li>
+            <li class="nav-item"><a class="nav-link" href="#"><i class="bi bi-tiktok"></i></a></li>
+
+            <!-- Language -->
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="languageDropdown" role="button"
+                 data-bs-toggle="dropdown" aria-expanded="false">English</a>
+              <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="languageDropdown">
+                <li><a class="dropdown-item" href="#">English</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <div class="align-items-center justify-content-center row flex-grow-1 text-center text-white hero-section">
+      <div class="col">
+        <h1>GLOBALLY INSPIRED, LOCALLY</h1>
+        <h2>SOURCED</h2>
+        <h3>KAILUA'S CRAFT KITCHEN AND LOUNGE</h3>
+        <h4>Live Music Fridays and Saturdays</h4>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="mt-auto py-4">
+      <div class="container">
+        <div class="row text-white">
+          <!-- Location -->
+          <div class="col-md-3">
+            <h3>LOCATION</h3>
+            <strong>KAILUA</strong><br>
+            32 Malinu Ave,<br>
+            Kailua, HI 96734<br>
+            (808) 261-6733
+          </div>
+
+          <!-- Hours -->
+          <div class="col-md-3">
+            <h3>BUSINESS HOURS</h3>
+            <p class="mb-1 fw-bold">Mon, Wed, Thu</p>
+            OPEN 4pm – 10pm<br>
+            Happy Hour 4pm – 6pm<br>
+            Dinner 4pm – 9pm<br><br>
+
+            <p class="mb-1 fw-bold">Fridays</p>
+            OPEN 4pm – 11pm<br>
+            Happy Hour 4pm – 6pm<br>
+            Dinner 4pm – 10pm
+          </div>
+
+          <!-- Saturdays -->
+          <Col md={3}>
+            <h3 className="invisible">_</h3> {/* Keeps alignment */}
+            <p className="mb-1 fw-bold">Saturdays</p>
+            OPEN 9am – 11pm<br />
+            Brunch 9am – 1pm<br />
+            Happy Hour 4pm – 6pm<br />
+            Dinner 4pm – 10pm
+          </Col>
+          
+          <!-- Subscribe -->
+          <div class="col-md-3">
+            <h3>SUBSCRIBE</h3>
+            <input type="text" class="form-control mb-2" placeholder="First Name">
+            <input type="text" class="form-control mb-2" placeholder="Last Name">
+            <input type="email" class="form-control mb-2" placeholder="Email Address">
+            <button class="btn btn-light">Sign Up</button>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JS -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous">
+    </script>
+  </body>
+</html>
